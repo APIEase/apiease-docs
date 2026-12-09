@@ -4,7 +4,7 @@ description: How to configure HTTP requests in APIEase.
 ---
 # HTTP Requests
 
-HTTP API requests are highly configurable with many options.  HTTP requests allow you to securely call any external API directly from your Shopify store or through other trigger methods such as webhooks, storefront app proxy, or a recurring schedule.
+HTTP requests call external APIs from your Shopify store or through triggers such as webhooks, a storefront app proxy, or a recurring schedule. See [HTTP Parameters](../../general/apiease-details/system/system-parameters/http-parameters.md) for supported authentication and HTTPS certificate behavior.
 
 ![HTTP request editor](https://cdn.shopify.com/s/files/1/0733/1820/3680/files/add-http-api-requests.png?v=1744748372)
 
