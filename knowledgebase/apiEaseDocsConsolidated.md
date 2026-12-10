@@ -5067,7 +5067,7 @@ Functions run inside the parent Liquid request execution. They are not standalon
 
 ## Open the Functions page
 
-In the APIEase admin, select **Functions** from the main navigation.
+In the APIEase admin, open **Resources**, then select **Functions**.
 
 ## What you can do
 
@@ -5089,7 +5089,7 @@ The Functions page shows a table with five columns:
 
 Additional list behavior:
 
-- Use the **Add function** button to create a new function.
+- Use the **Add Function** button to create a new function.
 - If a delete is in progress, the row is dimmed and marked **Will be deleted**.
 - If no functions exist yet, the page shows `No functions yet.`
 
@@ -5113,11 +5113,11 @@ The editor supports the same save bar behavior used elsewhere in APIEase:
 
 ## Function parameters
 
-Each parameter row includes:
-
-- **Name**: Required
-- **Description**: Optional
-- **Type**: Required metadata
+1. On the Functions page, select **Add Function** to create a function, or select a saved function's name to edit it.
+2. Beside **Parameters**, select **Add parameter**. A new row appears.
+3. Enter a unique parameter name and choose a type. You can also add a description.
+4. To add another parameter, select **Add parameter** again and fill in the new row.
+5. When you're finished, select **Save** in the save bar.
 
 Supported parameter types:
 
